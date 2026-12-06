@@ -1,1 +1,3 @@
-[![Never Gonna Give You Up](https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg)](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+<div align="center">
+  <img height="350" src="https://media.giphy.com/media/Vuw9m5wXviFIQ/giphy.gif" alt="rickroll" />
+</div>
